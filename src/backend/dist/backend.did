@@ -1,0 +1,41 @@
+type UpdateSlideArgs = 
+ record {
+   active: opt bool;
+   id: SlideId;
+   mediaType: opt MediaType;
+   mediaUrl: opt text;
+   order: opt nat;
+   title: opt text;
+ };
+type Timestamp = int;
+type SlideView = 
+ record {
+   active: bool;
+   createdAt: Timestamp;
+   id: SlideId;
+   mediaType: MediaType;
+   mediaUrl: text;
+   order: nat;
+   title: opt text;
+ };
+type SlideId = nat;
+type MediaType = 
+ variant {
+   image;
+   video;
+ };
+type AddSlideArgs = 
+ record {
+   mediaType: MediaType;
+   mediaUrl: text;
+   order: nat;
+   title: opt text;
+ };
+service : {
+  adminAddSlide: (args: AddSlideArgs) -> (SlideView);
+  adminGetAllSlides: () -> (vec SlideView);
+  adminRemoveSlide: (id: SlideId) -> (bool);
+  adminReorderSlides: (orderedIds: vec SlideId) -> (bool);
+  adminUpdateSlide: (args: UpdateSlideArgs) -> (opt SlideView);
+  getActiveSlides: () -> (vec SlideView) query;
+}

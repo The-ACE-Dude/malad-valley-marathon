@@ -1,0 +1,29 @@
+{
+  "overview": "Premium cinematic website for the Malad Valley Marathon — a Boston-qualifying endurance race through scenic western Idaho. Features a hero-driven homepage with countdown, full registration system, course details with elevation profiles, race info, tourism guide for Malad City, photo gallery, volunteer and sponsor pages, results, blog, and admin dashboard.",
+  "features": [
+    "Cinematic hero homepage with countdown timer and animated statistics",
+    "Multi-step registration system for Marathon, Half Marathon, 10K, and 5K",
+    "Interactive course page with elevation chart and pace calculator",
+    "Race information hub with schedule, aid stations, and spectator guide",
+    "Tourism-style About Malad page with lodging, dining, and attractions",
+    "Photo gallery with masonry layout and lightbox",
+    "Volunteer signup and sponsor package pages",
+    "Race results with search and Boston qualifier indicators",
+    "Blog and news section",
+    "Admin dashboard mockup",
+    "Dark/light mode with responsive mobile-first design"
+  ],
+  "category": "showcase",
+  "tags": [
+    "marathon",
+    "running",
+    "endurance",
+    "boston-qualifier",
+    "idaho",
+    "sports",
+    "event",
+    "registration",
+    "athletics"
+  ],
+  "last_updated": "2026-05-15T06:02:27.287Z"
+}

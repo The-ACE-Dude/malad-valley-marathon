@@ -1,0 +1,37 @@
+// Version: 1.0.0
+type List__415060402<T> = List__790383201<T>;
+type List__790383201<T> =
+  {
+    var blockIndex : Nat__490723111;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__490723111
+  };
+type MediaType__979792413 = {#image; #video};
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type SlideId__1004531771 = Nat;
+type Slide__706195905 =
+  {
+    var active : Bool;
+    createdAt : Timestamp__301639476;
+    id : SlideId__1004531771;
+    var mediaType : MediaType__979792413;
+    var mediaUrl : Text;
+    var order : Nat;
+    var title : ?Text
+  };
+type Timestamp__301639476 = Int;
+actor {
+  stable slides :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Slide__706195905]];
+      var elementIndex : Nat__490723111
+    };
+  stable slideshowCounter : {var nextId : Nat};
+  stable slideshowState :
+    {
+      counter : {var nextId : SlideId__1004531771};
+      slides : List__415060402<Slide__706195905>
+    }
+};
